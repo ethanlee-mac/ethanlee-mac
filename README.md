@@ -1,8 +1,8 @@
-<sub>BORA SARANG&nbsp;&nbsp;·&nbsp;&nbsp;INDEPENDENT DEVELOPER</sub>
+<sub>ETHAN LEE&nbsp;&nbsp;·&nbsp;&nbsp;INDEPENDENT DEVELOPER</sub>
 
 # Small, quiet apps for the Mac.
 
-I'm Bora Sarang. Making the apps I need through AI-assisted vibe coding is my hobby — menu bar companions, a solitaire collection, and small fixes for everyday friction. If something here is useful to you, try it.
+I'm Ethan Lee. Making the apps I need through AI-assisted vibe coding is my hobby — menu bar companions, a solitaire collection, and small fixes for everyday friction. If something here is useful to you, try it.
 
 <sub>필요한 앱을 AI와 함께 바이브 코딩으로 만들어 쓰는 것이 취미입니다.<br>필요하신 앱이 있다면 한 번 사용해 보세요.</sub>
 
