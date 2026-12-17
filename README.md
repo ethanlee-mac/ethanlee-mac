@@ -29,11 +29,7 @@ I'm Ethan Lee. Making the apps I need through AI-assisted vibe coding is my hobb
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<sub><strong>NOW</strong></sub><br>
-<sub>Polishing MS-Solitaire and a few smaller menu bar tools. New releases land on GitHub.</sub>
-</td>
-<td width="50%" valign="top">
+<td width="100%" valign="top">
 <sub><strong>ELSEWHERE</strong></sub><br>
 <sub><a href="https://github.com/ethanlee-mac">GitHub</a> &nbsp;·&nbsp; github.com/ethanlee-mac<br>
 <a href="mailto:leeborasarang@gmail.com">Email</a> &nbsp;·&nbsp; leeborasarang@gmail.com</sub>
@@ -41,4 +37,4 @@ I'm Ethan Lee. Making the apps I need through AI-assisted vibe coding is my hobb
 </tr>
 </table>
 
-<sub>1,714 CONTRIBUTIONS&nbsp;&nbsp;·&nbsp;&nbsp;18 PUBLIC REPOSITORIES&nbsp;&nbsp;·&nbsp;&nbsp;LAST UPDATED DEC 2026</sub>
+<sub>18 PUBLIC REPOSITORIES&nbsp;&nbsp;·&nbsp;&nbsp;LAST UPDATED DEC 2026</sub>
