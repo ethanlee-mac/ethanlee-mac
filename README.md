@@ -37,4 +37,4 @@ I'm Ethan Lee. Making the apps I need through AI-assisted vibe coding is my hobb
 </tr>
 </table>
 
-<sub>18 PUBLIC REPOSITORIES&nbsp;&nbsp;·&nbsp;&nbsp;LAST UPDATED DEC 2026</sub>
+<sub>6 PUBLIC REPOSITORIES&nbsp;&nbsp;·&nbsp;&nbsp;LAST UPDATED DEC 2026</sub>
