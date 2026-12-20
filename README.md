@@ -16,7 +16,7 @@ I'm Ethan Lee. Making the apps I need through AI-assisted vibe coding is my hobb
 <a href="https://github.com/ethanlee-mac/ApexKey"><img src="assets/apexkey.png" width="48" height="48" align="left" hspace="14" vspace="2" alt="ApexKey icon"></a> **[ApexKey](https://github.com/ethanlee-mac/ApexKey)** &nbsp;·&nbsp; <sub>SWIFT</sub> &nbsp;·&nbsp; <sub><a href="https://ethanlee-mac.github.io/ApexKey/">SITE ↗</a></sub><br>
 <sub>A menu bar launcher that triggers any app's menu command with a shortcut.</sub><br clear="left">
 
-<a href="https://github.com/ethanlee-mac/QuickHeadline"><img src="assets/quickheadline.png" width="48" height="48" align="left" hspace="14" vspace="2" alt="QuickHeadline icon"></a> **[QuickHeadline](https://github.com/ethanlee-mac/QuickHeadline)** &nbsp;·&nbsp; <sub>SWIFT</sub><br>
+<a href="https://github.com/ethanlee-mac/QuickHeadline"><img src="assets/quickheadline.png" width="48" height="48" align="left" hspace="14" vspace="2" alt="QuickHeadline icon"></a> **[QuickHeadline](https://github.com/ethanlee-mac/QuickHeadline)** &nbsp;·&nbsp; <sub>SWIFT</sub> &nbsp;·&nbsp; <sub><a href="https://ethanlee-mac.github.io/QuickHeadline/">SITE ↗</a></sub><br>
 <sub>A calm menu bar reader for Japanese and English stories.</sub><br clear="left">
 
 <a href="https://github.com/ethanlee-mac/MS-Solitaire"><img src="assets/ms-solitaire.png" width="48" height="48" align="left" hspace="14" vspace="2" alt="MS-Solitaire icon"></a> **[MS-Solitaire](https://github.com/ethanlee-mac/MS-Solitaire)** &nbsp;·&nbsp; <sub>SWIFTUI</sub><br>
@@ -24,6 +24,9 @@ I'm Ethan Lee. Making the apps I need through AI-assisted vibe coding is my hobb
 
 <a href="https://github.com/ethanlee-mac/VocalCut"><img src="assets/vocalcut.png" width="48" height="48" align="left" hspace="14" vspace="2" alt="VocalCut icon"></a> **[VocalCut](https://github.com/ethanlee-mac/VocalCut)** &nbsp;·&nbsp; <sub>SWIFTUI</sub><br>
 <sub>Splits a song into vocals and instrumental right on your Mac.</sub><br clear="left">
+
+<a href="https://github.com/ethanlee-mac/GadgetCut"><img src="assets/gadgetcut.png" width="48" height="48" align="left" hspace="14" vspace="2" alt="GadgetCut icon"></a> **[GadgetCut](https://github.com/ethanlee-mac/GadgetCut)** &nbsp;·&nbsp; <sub>SWIFTUI</sub> &nbsp;·&nbsp; <sub><a href="https://ethanlee-mac.github.io/GadgetCut/">SITE ↗</a></sub><br>
+<sub>Turns a product JSON into a narrated gadget video with your cloned voice.</sub><br clear="left">
 
 ---
 
@@ -37,4 +40,4 @@ I'm Ethan Lee. Making the apps I need through AI-assisted vibe coding is my hobb
 </tr>
 </table>
 
-<sub>6 PUBLIC REPOSITORIES&nbsp;&nbsp;·&nbsp;&nbsp;LAST UPDATED DEC 2026</sub>
+<sub>7 PUBLIC REPOSITORIES&nbsp;&nbsp;·&nbsp;&nbsp;LAST UPDATED DEC 2026</sub>
