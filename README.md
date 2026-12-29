@@ -28,6 +28,9 @@ I'm Ethan Lee. Making the apps I need through AI-assisted vibe coding is my hobb
 <a href="https://github.com/ethanlee-mac/GadgetCut"><img src="assets/gadgetcut.png" width="48" height="48" align="left" hspace="14" vspace="2" alt="GadgetCut icon"></a> **[GadgetCut](https://github.com/ethanlee-mac/GadgetCut)** &nbsp;·&nbsp; <sub>SWIFTUI</sub> &nbsp;·&nbsp; <sub><a href="https://ethanlee-mac.github.io/GadgetCut/">SITE ↗</a></sub><br>
 <sub>Turns a product JSON into a narrated gadget video with your cloned voice.</sub><br clear="left">
 
+<a href="https://github.com/ethanlee-mac/Userscripts"><img src="assets/userscripts.png" width="48" height="48" align="left" hspace="14" vspace="2" alt="Userscripts icon"></a> **[Userscripts](https://github.com/ethanlee-mac/Userscripts)** &nbsp;·&nbsp; <sub>JAVASCRIPT</sub><br>
+<sub>Single-file Safari userscripts for YouTube tweaks, Korean page translation, reader mode, and more.</sub><br clear="left">
+
 ---
 
 <table>
