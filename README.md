@@ -35,7 +35,7 @@ I'm Ethan Lee. Making the apps I need through AI-assisted vibe coding is my hobb
 <td width="100%" valign="top">
 <sub><strong>ELSEWHERE</strong></sub><br>
 <sub><a href="https://github.com/ethanlee-mac">GitHub</a> &nbsp;·&nbsp; github.com/ethanlee-mac<br>
-<a href="mailto:leeborasarang@gmail.com">Email</a> &nbsp;·&nbsp; leeborasarang@gmail.com</sub>
+<a href="mailto:leeborasarang@gmail.com">Email</a> &nbsp;·&nbsp; macethanlee@gmail.com</sub>
 </td>
 </tr>
 </table>
