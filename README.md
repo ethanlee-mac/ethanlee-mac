@@ -1,6 +1,18 @@
-<sub>ETHAN LEE&nbsp;&nbsp;·&nbsp;&nbsp;INDEPENDENT DEVELOPER</sub>
+<img src="assets/banner.png" width="100%" alt="Ethan Lee — Small, quiet apps for the Mac.">
 
-# Small, quiet apps for the Mac.
+<p align="center">
+  <sub>
+    <a href="https://ethanlee-mac.github.io/GadgetCut/">GadgetCut</a> &nbsp;·&nbsp;
+    <a href="https://ethanlee-mac.github.io/VocalCut/">VocalCut</a> &nbsp;·&nbsp;
+    <a href="https://ethanlee-mac.github.io/MS-Solitaire/">MS-Solitaire</a> &nbsp;·&nbsp;
+    <a href="https://ethanlee-mac.github.io/QuickHeadline/">QuickHeadline</a> &nbsp;·&nbsp;
+    <a href="https://ethanlee-mac.github.io/ApexKey/">ApexKey</a> &nbsp;·&nbsp;
+    <a href="https://ethanlee-mac.github.io/AGO/">AGO</a> &nbsp;·&nbsp;
+    <a href="https://github.com/ethanlee-mac/Userscripts">Userscripts</a>
+  </sub>
+</p>
+
+<sub><strong>ABOUT</strong></sub>
 
 I'm Ethan Lee. Making the apps I need through AI-assisted vibe coding is my hobby — menu bar companions, a solitaire collection, and small fixes for everyday friction. If something here is useful to you, try it.
 
@@ -33,14 +45,10 @@ I'm Ethan Lee. Making the apps I need through AI-assisted vibe coding is my hobb
 
 ---
 
-<table>
-<tr>
-<td width="100%" valign="top">
-<sub><strong>ELSEWHERE</strong></sub><br>
-<sub><a href="https://github.com/ethanlee-mac">GitHub</a> &nbsp;·&nbsp; github.com/ethanlee-mac<br>
-<a href="mailto:leeborasarang@gmail.com">Email</a> &nbsp;·&nbsp; macethanlee@gmail.com</sub>
-</td>
-</tr>
-</table>
+<p align="center">
+  <sub><strong>ELSEWHERE</strong></sub><br><br>
+  <sub><a href="https://github.com/ethanlee-mac">GitHub</a> &nbsp;·&nbsp; github.com/ethanlee-mac<br>
+  <a href="mailto:leeborasarang@gmail.com">Email</a> &nbsp;·&nbsp; macethanlee@gmail.com</sub>
+</p>
 
-<sub>7 PUBLIC REPOSITORIES&nbsp;&nbsp;·&nbsp;&nbsp;LAST UPDATED DEC 2026</sub>
+<p align="center"><sub>7 PUBLIC REPOSITORIES&nbsp;&nbsp;·&nbsp;&nbsp;LAST UPDATED JAN 2027</sub></p>
