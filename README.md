@@ -51,4 +51,4 @@ I'm Ethan Lee. Making the apps I need through AI-assisted vibe coding is my hobb
   <a href="mailto:leeborasarang@gmail.com">Email</a> &nbsp;·&nbsp; macethanlee@gmail.com</sub>
 </p>
 
-<p align="center"><sub>7 PUBLIC REPOSITORIES&nbsp;&nbsp;·&nbsp;&nbsp;LAST UPDATED JAN 2027</sub></p>
+<p align="center"><sub>8 PUBLIC REPOSITORIES&nbsp;&nbsp;·&nbsp;&nbsp;LAST UPDATED JAN 2027</sub></p>
